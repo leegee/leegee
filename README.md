@@ -78,10 +78,6 @@ retrieval · corpus processing
 
 ## GitHub activity
 
-The contribution graph is displayed automatically by GitHub below this
-profile README.
-
-::: {align="center"}
 `<a href="https://github.com/leegee">`{=html}
 `<img height="165" src="https://github-readme-stats.vercel.app/api?username=leegee&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=default#gh-light-mode-only" alt="Lee's GitHub statistics" />`{=html}
 `</a>`{=html} `<a href="https://github.com/leegee">`{=html}
@@ -93,7 +89,6 @@ profile README.
 `</a>`{=html} `<a href="https://github.com/leegee">`{=html}
 `<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leegee&layout=compact&hide_border=true&theme=github_dark#gh-dark-mode-only" alt="Most used languages (dark)" />`{=html}
 `</a>`{=html}
-:::
 
 For a more detailed view of recent work, see the [repository
 activity](https://github.com/leegee?tab=repositories) and the [commit
