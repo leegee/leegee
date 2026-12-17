@@ -1,4 +1,4 @@
-::: {align="center"}
+:::{align="center"}
 # Lee Goddard
 
 **Software engineer · Computational humanities · Historical text
