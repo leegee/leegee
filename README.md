@@ -84,11 +84,11 @@ retrieval · corpus processing
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leegee&layout=compact&hide_border=true&theme=default#gh-light-mode-only" alt="Most used languages" />
 </a>
 
-`<a href="https://github.com/leegee">
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=leegee&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=github_dark#gh-dark-mode-only" alt="Lee's GitHub statistics (dark)" />
-`</a> `<a href="https://github.com/leegee">
-`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leegee&layout=compact&hide_border=true&theme=github_dark#gh-dark-mode-only" alt="Most used languages (dark)" />
-`</a>
+<a href="https://github.com/leegee">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=leegee&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=github_dark#gh-dark-mode-only" alt="Lee's GitHub statistics (dark)" />
+</a> <a href="https://github.com/leegee">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leegee&layout=compact&hide_border=true&theme=github_dark#gh-dark-mode-only" alt="Most used languages (dark)" />
+</a>
 
 For a more detailed view of recent work, see the [repository
 activity](https://github.com/leegee?tab=repositories) and the [commit
