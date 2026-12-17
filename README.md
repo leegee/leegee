@@ -35,9 +35,6 @@ SolidJS · TypeScript
 
 ## Selected projects
 
-  --------------------------------------------------------------------------------------------------------------------------------------
-  Project                                                                                            Description
-  -------------------------------------------------------------------------------------------------- -----------------------------------
   [mutatis-mutandis-ensemble-extract](https://github.com/leegee/mutatis-mutandis-ensemble-extract)   Semantic ensemble search across
                                                                                                      historical texts; the main current
                                                                                                      research and development project.
@@ -57,7 +54,7 @@ SolidJS · TypeScript
 
   [wordnet-binary-search](https://github.com/leegee/wordnet-binary-search)                           A focused experiment in efficient
                                                                                                      lexical lookup.
-  --------------------------------------------------------------------------------------------------------------------------------------
+
 
 ------------------------------------------------------------------------
 
