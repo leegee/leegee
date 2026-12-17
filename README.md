@@ -1,17 +1,15 @@
-:::{align="center"}
+<div align="center">
+
 # Lee Goddard
 
-**Software engineer · Computational humanities · Historical text
-analysis**
+**Software engineer · Computational humanities · Historical text analysis**
 
-Building software for exploring language, texts, data and the histories
-they contain.
+Building software for exploring language, texts, data and the histories they contain.
 
 [GitHub repositories](https://github.com/leegee?tab=repositories) ·
-[Featured research
-project](https://github.com/leegee/mutatis-mutandis-ensemble-extract) ·
-[Personal website](https://lee.goddards.space)
-:::
+[Featured research project](https://github.com/leegee/mutatis-mutandis-ensemble-extract)
+
+</div>
 
 ------------------------------------------------------------------------
 
