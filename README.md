@@ -15,7 +15,7 @@ project](https://github.com/leegee/mutatis-mutandis-ensemble-extract) ·
 
 ## Current work
 
-### [Mutatis Mutandis --- Ensemble Extract](https://github.com/leegee/mutatis-mutandis-ensemble-extract)
+### [Mutatis Mutandis Ensemble Extract](https://github.com/leegee/mutatis-mutandis-ensemble-extract)
 
 An experimental research environment for semantic search across
 historical texts. It combines historical language models, multi-scale
@@ -29,8 +29,7 @@ transparent methods for discovering evidence in large text collections.
 **Technologies:** Python · MacBERTh · PostgreSQL · LanceDB · FastAPI ·
 SolidJS · TypeScript
 
-[Repository and documentation
-→](https://github.com/leegee/mutatis-mutandis-ensemble-extract)
+[Repository →](https://github.com/leegee/mutatis-mutandis-ensemble-extract)
 
 ------------------------------------------------------------------------
 
@@ -78,9 +77,7 @@ retrieval · corpus processing
 
 ## GitHub activity
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=leegee&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=github_dark#gh-dark-mode-only" alt="Lee's GitHub statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leegee&layout=compact&hide_border=true&theme=github_dark#gh-dark-mode-only" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=leegee&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=github_dark#gh-dark-mode-only" alt="Lee's GitHub statistics" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leegee&layout=compact&hide_border=true&theme=github_dark#gh-dark-mode-only" alt="Most used languages" />
 
 For a more detailed view of recent work, see the [repository
 activity](https://github.com/leegee?tab=repositories) and the [commit
@@ -89,6 +86,6 @@ project](https://github.com/leegee/mutatis-mutandis-ensemble-extract/commits/mai
 
 ------------------------------------------------------------------------
 
-`<sub>`{=html}Independent software development and research. Interested
+<sub>Independent software development and research. Interested
 in systems that make complex information more searchable, inspectable
-and understandable.`</sub>`{=html}
+and understandable.</sub>
