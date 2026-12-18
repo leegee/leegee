@@ -6,7 +6,7 @@ Building software for exploring language, texts, data and the histories they con
 
 [GitHub repositories](https://github.com/leegee?tab=repositories) ·
 [Featured research project](https://github.com/leegee/mutatis-mutandis-ensemble-extract) ·
-[Personal website](https://lee.goddards.space)
+[Linked In](https://www.linkedin.com/in/leegoddard/)
 
 ------------------------------------------------------------------------
 
