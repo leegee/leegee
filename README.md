@@ -1,14 +1,11 @@
 # Lee Goddard
 
-**Software engineer · Computational humanities · Historical text
-analysis**
+**Software engineer · Computational humanities · Historical text analysis**
 
-Building software for exploring language, texts, data and the histories
-they contain.
+Building software for exploring language, texts, data and the histories they contain.
 
 [GitHub repositories](https://github.com/leegee?tab=repositories) ·
-[Featured research
-project](https://github.com/leegee/mutatis-mutandis-ensemble-extract) ·
+[Featured research project](https://github.com/leegee/mutatis-mutandis-ensemble-extract) ·
 [Personal website](https://lee.goddards.space)
 
 ------------------------------------------------------------------------
@@ -26,8 +23,7 @@ how concepts and descriptions are expressed across time.
 conceptual change, computational approaches to close reading, and
 transparent methods for discovering evidence in large text collections.
 
-**Technologies:** Python · MacBERTh · PostgreSQL · LanceDB · FastAPI ·
-SolidJS · TypeScript
+**Technologies:** Python · MacBERTh · PostgreSQL · LanceDB · FastAPI · SolidJS · TypeScript
 
 [Repository →](https://github.com/leegee/mutatis-mutandis-ensemble-extract)
 
@@ -35,27 +31,27 @@ SolidJS · TypeScript
 
 ## Selected projects
 
-  [mutatis-mutandis-ensemble-extract](https://github.com/leegee/mutatis-mutandis-ensemble-extract)   Semantic ensemble search across
-                                                                                                     historical texts; the main current
-                                                                                                     research and development project.
+  [mutatis-mutandis-ensemble-extract](https://github.com/leegee/mutatis-mutandis-ensemble-extract)
+  Semantic ensemble search across historical texts; the main current research and development project.
 
-  [test-react-openlayers-ufo](https://github.com/leegee/test-react-openlayers-ufo)                   Maps Norwegian and global UFO sightings
+  [test-react-openlayers-ufo](https://github.com/leegee/test-react-openlayers-ufo)
+  Maps Norwegian and global UFO sightings
 
-  [html5-pcm-visual](https://github.com/leegee/html5-pcm-visual)                                     Audio visualisation implemented as
-                                                                                                     a web component.
+  [html5-pcm-visual](https://github.com/leegee/html5-pcm-visual)
+  Audio visualisation implemented as a web component.
 
-  [node-myremote](https://github.com/leegee/node-myremote)                                           Control a PC application with a mobile
-                                                                                                     phone, configured for Cubase
+  [node-myremote](https://github.com/leegee/node-myremote)
+  Control a PC application with a mobile phone, configured for Cubase
 
-  [webapp-midi-feathered](https://github.com/leegee/webapp-midi-feathered)                           Browser-based MIDI akin to Bear McCreary's
-                                                                                                     Foundation soundtrack
+  [webapp-midi-feathered](https://github.com/leegee/webapp-midi-feathered)
+  Browser-based MIDI akin to Bear McCreary's Foundation soundtrack
 
-  [wordnet-binary-search](https://github.com/leegee/wordnet-binary-search)                           Efficient lexical lookup.
-
+  [wordnet-binary-search](https://github.com/leegee/wordnet-binary-search)
+  Efficient lexical lookup.
 
 ------------------------------------------------------------------------
 
-## Technologies and tools
+## Usual Stack
 
 **Languages:** Python · TypeScript · JavaScript · SQL · C#
 
