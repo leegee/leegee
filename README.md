@@ -39,21 +39,18 @@ SolidJS · TypeScript
                                                                                                      historical texts; the main current
                                                                                                      research and development project.
 
-  [test-react-openlayers-ufo](https://github.com/leegee/test-react-openlayers-ufo)                   Experiments with geospatial data,
-                                                                                                     mapping and React/OpenLayers.
+  [test-react-openlayers-ufo](https://github.com/leegee/test-react-openlayers-ufo)                   Maps Norwegian and global UFO sightings
 
   [html5-pcm-visual](https://github.com/leegee/html5-pcm-visual)                                     Audio visualisation implemented as
                                                                                                      a web component.
 
-  [node-myremote](https://github.com/leegee/node-myremote)                                           A mobile remote-control experiment
-                                                                                                     using scripting and networked
-                                                                                                     device interaction.
+  [node-myremote](https://github.com/leegee/node-myremote)                                           Control a PC application with a mobile
+                                                                                                     phone, configured for Cubase
 
-  [webapp-midi-feathered](https://github.com/leegee/webapp-midi-feathered)                           Browser-based MIDI and music
-                                                                                                     interface experiments.
+  [webapp-midi-feathered](https://github.com/leegee/webapp-midi-feathered)                           Browser-based MIDI akin to Bear McCreary's
+                                                                                                     Foundation soundtrack
 
-  [wordnet-binary-search](https://github.com/leegee/wordnet-binary-search)                           A focused experiment in efficient
-                                                                                                     lexical lookup.
+  [wordnet-binary-search](https://github.com/leegee/wordnet-binary-search)                           Efficient lexical lookup.
 
 
 ------------------------------------------------------------------------
