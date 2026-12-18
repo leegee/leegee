@@ -65,9 +65,10 @@ retrieval · corpus processing
 
 ------------------------------------------------------------------------
 
+<a id="stats"></a>
+
 ## GitHub activity
 
-<a id="stats"></a>
 <a href="#stats"><img height="165" src="https://github-readme-stats.vercel.app/api?username=leegee&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=github_dark#gh-dark-mode-only" alt="Lee's GitHub statistics" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leegee&layout=compact&hide_border=true&theme=github_dark#gh-dark-mode-only" alt="Most used languages" /></a>
 
 For a more detailed view of recent work, see the [repository
